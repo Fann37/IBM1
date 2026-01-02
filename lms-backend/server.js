@@ -20,7 +20,7 @@ app.get("/", (req, res) => {
   res.send("Express LMS API is running");
 });
 
-const PORT = 5000;
+const PORT = 3000;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
